@@ -1,0 +1,22 @@
+{
+  "name": "Accessible for All",
+  "short_name": "Accessible",
+  "description": "An inclusive web app with accessibility features - screen reader support, keyboard navigation, high contrast, text resizing, voice input, and more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6f3",
+  "theme_color": "#2563eb",
+  "orientation": "any",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["accessibility", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
